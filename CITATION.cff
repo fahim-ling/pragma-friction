@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use PragmaFriction-Bench or its schema specification, please cite it as below."
+title: "PragmaFriction-Bench: A Cross-Cultural Pragmatic Friction & Alignment Benchmark"
+version: 0.1.0
+date-released: 2026-12-21
+license: CC-BY-NC-4.0
+repository-code: "https://github.com/fahim-ling/pragma-friction-bench"
+url: "https://sylhex.pages.dev/"
+authors:
+  - family-names: Ahmed
+    given-names: Fahim
+    alias: fahim-ling
+    orcid: "https://orcid.org/0009-0001-5383-1081"
+    email: "contact.fahim.ling@gmail.com"
+    website: "https://fahim-ling.github.io"
+keywords:
+  - cross-cultural pragmatics
+  - llm evaluation
+  - ai alignment
+  - sycophancy
+  - low-resource nlp
+  - sylheti
+  - bangla
+  - pragmatic friction
