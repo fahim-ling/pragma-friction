@@ -124,7 +124,7 @@ This is an open, early-stage schema and I welcome feedback from linguists, nativ
 
 ## Author & Links
 
-- **Author:** Fahim Ahmed (`fahim-ling`) — Independent Researcher
+- **Author:** Fahim Ahmed (`fahim-ling`)
 - **Website:** [sylhex.pages.dev](https://sylhex.pages.dev/)
 - **Workbench:** [SYLHEX Research](https://sylhex-research.ai.studio)
 - **Portfolio:** [fahim-ling.github.io](https://fahim-ling.github.io)
