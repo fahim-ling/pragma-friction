@@ -2,7 +2,11 @@
 
 **A Cross-Cultural Pragmatic Friction & Alignment Benchmark**
 
-`Status: v0.1 (Early Stage)` · `Languages: syl, bn, en` · `License: CC BY-NC 4.0`
+| Project Info | Details |
+| :--- | :--- |
+| **Status** | `v0.1 (Early Stage)` |
+| **Languages** | `syl`, `bn`, `en` |
+| **License** | `CC BY-NC 4.0` |
 
 ---
 
