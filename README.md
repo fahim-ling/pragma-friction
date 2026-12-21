@@ -38,7 +38,7 @@ This project is a small, structured starting point for recording and testing tho
 ## Files in This Repository
 
 - `schema/pragma_friction_cases.tsv` — 15-column header template for benchmark cases
-- `schema/pragma_evaluation_runs.tsv` — 13-column header template for model evaluation runs
+- `schema/pragma_friction_evaluation_runs.tsv` — 13-column header template for model evaluation runs
 - `schema/pragma_friction_sources.tsv` — 6-column header template for source and license tracking
 - `CITATION.cff` — Citation metadata (enables GitHub's "Cite this repository" button)
 
