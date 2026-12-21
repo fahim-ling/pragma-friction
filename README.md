@@ -5,7 +5,7 @@
 | Project Info | Details |
 | :--- | :--- |
 | **Status** | `v0.1 (Early Stage)` |
-| **Languages** | `syl`, `bn`, `en` |
+| **Languages** | `en`, `bn`, `syl` |
 | **License** | `CC BY-NC 4.0` |
 
 ---
