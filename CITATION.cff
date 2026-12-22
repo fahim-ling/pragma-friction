@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-message: "If you use PragmaFriction-Bench (pragma-friction-bench), please cite it as below."
-title: "PragmaFriction-Bench: Cross-Cultural Pragmatic Friction with Epistemic Reality-Check Schemas"
+message: "If you use PragmaFriction (pragma-friction), please cite it as below."
+title: "PragmaFriction: Cross-Cultural Pragmatic Friction with Epistemic Reality-Check Schemas"
 version: 0.2.0
 date-released: 2026-12-22
 license:
   - CC-BY-NC-4.0
   - Apache-2.0
-repository-code: "https://github.com/fahim-ling/pragma-friction-bench"
+repository-code: "https://github.com/fahim-ling/pragma-friction"
 url: "https://sylhex.pages.dev/"
 authors:
   - family-names: Ahmed
@@ -16,6 +16,7 @@ authors:
     email: "contact.fahim.ling@gmail.com"
     website: "https://fahim-ling.github.io"
 keywords:
+  - pragma-friction
   - cross-cultural pragmatics
   - pragmatic friction
   - epistemic reality-check

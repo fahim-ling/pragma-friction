@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-test_validate_tsv.py — Unit tests for dual-mode PragmaFriction-Bench validate_tsv.py.
+test_validate_tsv.py — Unit tests for dual-mode PragmaFriction validate_tsv.py.
 
 What it does:
   Tests empty schemas, valid linked rows across both tracks, refuted_claim guardrail,

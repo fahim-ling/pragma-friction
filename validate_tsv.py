@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """
-validate_tsv.py — Dual-mode TSV validator for PragmaFriction-Bench (v0.2).
+validate_tsv.py — Dual-mode TSV validator for PragmaFriction (v0.2).
 
 What it does:
   Validates all 6 UTF-8 TSV schemas across Track 1 (cross-cultural pragmatic
   friction) and Track 2 (epistemic reality-check schemas).
 Why it exists:
   Works seamlessly in both repositories with zero private data:
-    - Private pragma-friction-bench-db: validates working rows inside data/
-    - Public pragma-friction-bench:     validates templates inside schema/ + reality_check/
+    - Private pragma-friction-db: validates working rows inside data/
+    - Public pragma-friction:     validates templates inside schema/ + reality_check/
 How it behaves for the user:
   Prints clear per-file errors and exits 1 on failure, or prints a concise OK summary
   and exits 0 when every check passes.
